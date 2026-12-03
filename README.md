@@ -25,3 +25,7 @@ playbook-check playbooks/single-card-vllm.yaml   # exit 0=全完成且证据齐 
 
 2026-11-10 存在性普查（`portfolio/second-half-census-2026-11-10.json` P3）判定：
 实测字节已在四个姊妹仓库，缺的是登记与组织。本仓库补的就是这一格。
+
+## 更多
+
+这只是其中一件。其余项目（含每个数字的落盘来源与复现命令）在 [AI Agent 求职作品集](https://wanxiangapp.xyz/portfolio/) 里。
